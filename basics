@@ -1,1 +1,10 @@
-
+public class Main {
+    public static void main(String[] args) {
+        System.out.println("=== Изучаем переменные и типы данных ===");
+        
+        // 1. Переменные и типы данных
+        int age = 25;                           // Целое число
+        double height = 1.75;                   // Дробное число
+        String name = "Алексей";                // Строка
+        boolean isStudent = true;               // Логический тип (true/false)
+        char grade = 'A';                       // Символ
